@@ -1,0 +1,28 @@
+.container {
+    background-color: var(--background-primary);
+    height: 100vh;
+    display: flex;
+    margin-inline: 15.5rem;
+
+    @media (max-width: 768px) {
+        margin-inline: 1.25rem;
+    }
+
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-text h1{
+    font: var(--title-font);
+    color: var(--content-primary);
+}
+
+.header-text p{
+    font: var(--paragraph-md);
+    color: var(--content-secondary);
+    margin-top: 0.5rem;
+}

@@ -1,0 +1,37 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+:root {
+    --content-primary: #FFFFFF;
+    --content-secondary: #98959D;
+    --content-tertiary: #666666;
+    --brand-color: #9282FA;
+
+    --background-primary: #151515;
+    --background-secondary: #1E1E1E;
+    --background-tertiary: #23242c;
+    --background-highlight: #bdb4fa;
+
+    --border-primary: #3e3c41;
+    --border-secondary: #86818c;
+    --border-divisor: #353339;
+
+    --inter-ff: "Inter", sans-serif;
+    --inter-tight-ff: "Inter Tight", sans-serif;
+
+
+    --title-font: 700 1.5rem/2rem var(--inter-tight-ff);
+    --paragraph-md: 500 0.875rem/1.5rem var(--inter-ff);
+    --paragraph-sm: 500 0.75rem/1rem var(--inter-ff);
+    --label-lg: 700 1rem/1.5rem var(--inter-ff);
+    --label-md: 700 0.875rem/1.5rem var(--inter-ff);
+    --label-sm: 700 0.75rem/1rem var(--inter-ff);
+    --link-font: 500 0.75rem/1rem var(--inter-ff);
+}
+
+a {
+    /* text-decoration: none; */
+    font: var(--link-font);
+}
