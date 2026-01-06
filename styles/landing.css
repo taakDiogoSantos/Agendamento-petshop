@@ -1,20 +1,44 @@
-.container {
-    background-color: var(--background-primary);
+.page{
+    background-color: var(--background-secondary);
     height: 100vh;
-    display: flex;
-    margin-inline: 15.5rem;
+}
 
+.agenda {
+    margin-inline: 15.5rem;
+    margin-top: 5rem;
+    padding-top: 0.7rem;
+    
     @media (max-width: 768px) {
         margin-inline: 1.25rem;
+        margin-top: 9px;
     }
+}
 
+#logo {
+    display: flex;
+    flex-direction: row;
+    color: var(--brand-color);
+    padding: 12px 20px;
+
+    @media (max-width: 768px) {
+    }
+}
+
+#logo img {
+    margin-right: 4px;
 }
 
 header {
     width: 100%;
     display: flex;
     justify-content: space-between;
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+        align-items: start;
+    }
 }
+
 
 .header-text h1{
     font: var(--title-font);
