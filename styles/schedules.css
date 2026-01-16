@@ -19,6 +19,8 @@
   font-size: 0.87rem;
 }
 
+
+
 .schedule-period {
   border: 1px solid #2e2c30;
   border-radius: 0.5rem;
@@ -81,7 +83,11 @@
   justify-content: space-between;
 
   @media (max-width: 768px) {
-     
+     flex-direction: column;
+      align-items: flex-start;
+
+     padding-bottom: 1rem
+
   }
 }
 
@@ -100,6 +106,7 @@
   cursor: pointer;
   text-decoration: none;
   color: var(--content-secondary);
+
 }
 
 .schedule-period ul li + li {
@@ -118,5 +125,11 @@
 
   .schedule > header {
     flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .schedule-period ul li .cancel {
+    align-self: flex-end;
   }
 }

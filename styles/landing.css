@@ -1,6 +1,7 @@
 .page{
     background-color: var(--background-secondary);
-    height: 100vh;
+    min-height: 100vh;
+    padding-bottom: 1rem;
 }
 
 .agenda {
@@ -22,9 +23,6 @@
     padding: 12px 20px;
     background-color: #2E2C30 ;
     border-bottom-right-radius: 0.75rem;
-
-    @media (max-width: 768px) {
-    }
 
 }
 
