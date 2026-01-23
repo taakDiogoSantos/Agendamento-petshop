@@ -1,0 +1,21 @@
+.btn-new{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    padding: .75rem 1.5rem;
+    
+    @media (max-width: 768px) {
+        justify-content: center;
+        background-color: #23242C;
+    }
+}
+
+.btn-new button{
+    padding: .75rem 1.5rem;
+
+    background: #9282FA;
+    border-radius: 8px;
+}
+
+
+
